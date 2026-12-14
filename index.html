@@ -3,329 +3,1125 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Personal Portfolio</title>
+    <meta
+      name="description"
+      content="Nazma Begum — Full-Stack Developer, App Developer, and AI/ML Enthusiast."
+    />
+    <meta name="theme-color" content="#080d18" />
+    <title>Nazma Begum | Developer Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
     <link rel="stylesheet" href="portStyle.css" />
   </head>
   <body>
-    <div id="half_body">
-      <nav>
-        <div id="navBar">
-          <span id="name">NAZMA BEGUM</span>
-          <div id="options">
-            <a href="#about">About</a>
-            <a href="#skills">Skills</a>
-            <a href="#projects">Projects</a>
-            <a href="#contact">Contact</a>
-          </div>
+    <header class="site-header">
+      <nav class="nav container" aria-label="Main navigation">
+        <a class="brand" href="#home"
+          ><span class="brand-mark">N</span> nazma<span class="brand-dot"
+            >.</span
+          ></a
+        >
+        <button
+          class="menu-toggle"
+          aria-label="Toggle navigation"
+          aria-expanded="false"
+        >
+          <span></span><span></span><span></span>
+        </button>
+        <div class="nav-links">
+          <a href="#about">About</a><a href="#skills">Skills</a
+          ><a href="#certifications">Certifications</a>
+          <a href="#achievements">Achievements</a>
+          <a href="#contact" class="nav-cta">Let's talk <span>↗</span></a>
         </div>
       </nav>
-      <section>
-        <div class="section" id="front">
-          <div id="frontText">
-            <h2>
-              Hi, I'm
-              <h1>NAZMA</h1>
-            </h2>
+    </header>
+
+    <main>
+      <section class="hero section-pad" id="home">
+        <div class="hero-glow glow-one"></div>
+        <div class="hero-glow glow-two"></div>
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <div class="eyebrow">
+              <span class="status-dot"></span> Available for opportunities
+            </div>
+            <p class="hero-kicker">HELLO, I'M NAZMA BEGUM</p>
+            <h1>
+              I build digital<br /><span>experiences</span> that<br />make an
+              impact.
+            </h1>
+            <p class="hero-description">
+              Full-Stack Developer, App Developer, and AI/ML Enthusiast. I turn
+              ideas into useful web applications, mobile experiences, and
+              intelligent solutions.
+            </p>
+            <div class="hero-actions">
+              <a class="button button-primary" href="#projects"
+                >Explore my work <span>↗</span></a
+              ><a class="button button-ghost" href="#contact">Get in touch</a>
+            </div>
+            <div class="hero-socials">
+              <a href="https://github.com/" target="_blank" rel="noreferrer"
+                >GitHub ↗</a
+              ><a
+                href="https://www.linkedin.com/"
+                target="_blank"
+                rel="noreferrer"
+                >LinkedIn ↗</a
+              ><span>Based in Bangladesh</span>
+            </div>
+          </div>
+          <div class="hero-visual">
+            <div class="portrait-frame">
+              <img src="front.jpg" alt="Portrait of Nazma Begum" />
+              <div class="portrait-shine"></div>
+            </div>
+            <div class="floating-card card-code">
+              <span class="mini-icon">⌘</span>
+              <div>
+                <strong>Code</strong><small>Build · Create · Improve</small>
+              </div>
+            </div>
+            <div class="floating-card card-ai">
+              <span class="mini-icon purple">✳</span>
+              <div>
+                <strong>AI + ML</strong><small>Learning by building</small>
+              </div>
+            </div>
+            <div class="orbit orbit-one"></div>
+            <div class="orbit orbit-two"></div>
+          </div>
+        </div>
+        <div class="container hero-bottom">
+          <span>SCROLL TO EXPLORE</span><span class="scroll-line"></span
+          ><span>01 / 06</span>
+        </div>
+      </section>
+
+      <section class="section-pad about-section" id="about">
+        <div class="container two-col">
+          <div class="section-intro">
+            <p class="section-label">01 — ABOUT ME</p>
+            <h2>Curious mind.<br /><span>Builder's mindset.</span></h2>
+          </div>
+          <div class="about-content">
+            <p class="lead">
+              I'm a Computer Science and Engineering student who enjoys creating
+              practical technology and learning how things work under the hood.
+            </p>
             <p>
-              Aspiring Front-End Developer | Programmer<br />
-              <br /><i
-                >"Web development is the art of weaving dreams into code,
-                <br />where creativity meets functionality to build the
-                bridges<br />of the digital world"</i
-              >
+              My journey has grown from front-end development into full-stack
+              web development, cross-platform app development, and machine
+              learning. I enjoy connecting thoughtful user experiences with
+              reliable functionality and exploring how AI can solve real
+              problems.
+            </p>
+            <div class="about-facts">
+              <div><strong>03</strong><span>Development areas</span></div>
+              <div><strong>∞</strong><span>Things to learn</span></div>
+              <div><strong>01</strong><span>Curious mindset</span></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section-pad skills-section" id="skills">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">02 — WHAT I WORK WITH</p>
+              <h2>My <span>toolkit</span></h2>
+            </div>
+            <p class="section-note">
+              Technologies and tools I have learned and used across projects and
+              coursework.
             </p>
           </div>
-          <div id="frontImg"></div>
-        </div>
-      </section>
-      <section id="about">
-        <div class="section">
-          <div class="heading">
-            <h3>ABOUT ME</h3>
-          </div>
-          <div id="about_container">
-            <div id="abtImg"></div>
-            <div id="aboutText">
-              I'm a CSE student passionate about front-end web development. I
-              enjoy writing clean code, designing smooth UI, and continuously
-              learning new technologies to improve my craft.
-            </div>
-          </div>
-        </div>
-      </section>
-    </div>
-    <div id="full_body">
-      <section id="skills">
-        <div class="section" id="skills_container">
-          <div class="heading">
-            <h3>SKILLS</h3>
-          </div>
-          <div id="skillsList">
-            <div class="skill">
-              <span class="text">Java</span>
-              <p>
-                Familiar with OOP concepts, practiced through academic
-                coursework and problem solving.
-              </p>
-            </div>
-            <div class="skill">
-              <span class="text">HTML</span>
-              <p>
-                Comfortable building structured, semantic web pages from
-                scratch.
-              </p>
-            </div>
-            <div class="skill">
-              <span class="text">CSS</span>
-              <p>
-                Can style responsive layouts with flexbox, grid, and custom
-                design.
-              </p>
-            </div>
-            <div class="skill">
-              <span class="text">JS</span>
-              <p>
-                Able to add interactivity and logic to web pages with vanilla
-                JS.
-              </p>
-            </div>
-            <div class="skill">
-              <span class="text">React</span>
-              <p>
-                Able to build dynamic and reusable UI components using React and
-                hooks.
-              </p>
-            </div>
-            <div class="skill">
-              <span class="text">Git</span>
-              <p>
-                Use regularly for version control and managing project
-                repositories on GitHub.
-              </p>
-            </div>
-            <div class="skill">
-              <span class="text">Dart</span>
-              <p>
-                Currently learning as part of mobile development with Flutter.
-              </p>
-            </div>
-            <div class="skill">
-              <span class="text">Flutter</span>
-              <p>
-                Exploring cross-platform mobile app development as a new skill.
-              </p>
-            </div>
-            <div class="skill">
-              <span class="text">Supabase</span>
-              <p>
-                Basic experience using it as a backend and database for small
-                projects.
-              </p>
-            </div>
+          <div class="skill-grid">
+            <article class="skill-card">
+              <div class="skill-icon">⌘</div>
+              <h3>Web Development</h3>
+              <p>Building responsive interfaces and web applications.</p>
+              <div class="tags">
+                <span>HTML</span><span>CSS</span><span>JavaScript</span
+                ><span>Tailwind CSS</span><span>React</span><span>Node.js</span
+                ><span>Express</span><span>MongoDB</span>
+              </div>
+            </article>
+            <article class="skill-card">
+              <div class="skill-icon purple-icon">▣</div>
+              <h3>App Development</h3>
+              <p>Creating cross-platform mobile application experiences.</p>
+              <div class="tags">
+                <span>Flutter</span><span>Dart</span><span>Supabase</span
+                ><span>PostgreSQL</span>
+              </div>
+            </article>
+            <article class="skill-card">
+              <div class="skill-icon blue-icon">✳</div>
+              <h3>AI & Machine Learning</h3>
+              <p>Exploring data-driven models and computer vision.</p>
+              <div class="tags">
+                <span>Python</span><span>scikit-learn</span
+                ><span>TensorFlow</span><span>Keras</span><span>YOLO</span
+                ><span>OpenCV</span><span>Pandas</span><span>NumPy</span
+                ><span>FastAPI</span>
+              </div>
+            </article>
+            <article class="skill-card">
+              <div class="skill-icon green-icon">◈</div>
+              <h3>Programming & Tools</h3>
+              <p>Problem solving, version control, and development workflow.</p>
+              <div class="tags">
+                <span>Java</span><span>C++</span><span>Git</span
+                ><span>GitHub</span><span>Google Colab</span>
+              </div>
+            </article>
           </div>
         </div>
       </section>
-      <section id="projects">
-        <div class="section" id="proj_container">
-          <div class="heading">
-            <h3>PROJECTS</h3>
-          </div>
-          <div id="projects">
-            <div class="project" onclick="openModal('modal1')">
-              <h3>Amazon Home-Page</h3>
-              <p>
-                Desktop-only Amazon homepage replica using HTML & CSS. Best
-                viewed on wide screens. Responsive version coming soon.
-              </p>
-            </div>
-            <div class="project" onclick="openModal('modal2')">
-              <h3>Rock-Paper-Scissor</h3>
-              <p>
-                A fun and interactive game where you play against the computer.
-                Built with JavaScript for quick gameplay and instant results.
-              </p>
-            </div>
-            <div class="project" onclick="openModal('modal3')">
-              <h3>Responsive Analog Clock</h3>
-              <p>
-                A stylish, real-time analog clock built with HTML, CSS, and
-                JavaScript. Fully responsive and works smoothly on all devices.
-              </p>
-            </div>
-            <div class="project" onclick="openModal('modal4')">
-              <h3>Currency Convertor</h3>
-              <p>
-                A responsive web application to accurately convert amounts
-                between different currencies.
-              </p>
-            </div>
-            <div class="project" onclick="openModal('modal5')">
-              <h3>Tic-Tac-Toe</h3>
-              <p>
-                A simple and interactive two-player game built with JavaScript.
-                Features a clean UI, win detection, and restart option.
-              </p>
-            </div>
-            <div class="project" onclick="openModal('modal6')">
-              <h3>TestyBites Website</h3>
-              <p>
-                Based on a tutorial, but fully customized with my own content,
-                layout changes, and design improvements.
-              </p>
-            </div>
-            <!-- Weather Application -->
-            <a
-              href="https://weather-application-using-react-indol.vercel.app/"
-              target="_blank"
-              class="project"
-            >
-              <h3>Weather Dashboard</h3>
-              <p>
-                A responsive weather app with real-time city search, 5-day
-                forecast, dynamic backgrounds, and temperature trend charts
-                powered by the OpenWeatherMap API.
-              </p>
-            </a>
 
-            <!-- Invoice Generator -->
-            <a
-              href="https://invoice-generator-using-react.vercel.app"
-              target="_blank"
-              class="project"
+      <section class="section-pad projects-section" id="projects">
+        <div class="container">
+          <div class="section-heading">
+            <div>
+              <p class="section-label">03 — SELECTED WORK</p>
+              <h2>Projects that <span>speak</span></h2>
+            </div>
+            <p class="section-note">
+              Explore my work across full-stack web development, mobile
+              applications, and AI/machine learning.
+            </p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter projects">
+            <button
+              class="filter-btn active"
+              data-filter="all"
+              aria-pressed="true"
             >
-              <h3>InvoiceFlow</h3>
-              <p>
-                A professional invoice management app for freelancers — create,
-                edit, and download invoices as PDF with auto-calculated totals,
-                tax, and discount support.
-              </p>
-            </a>
+              All projects <span>20</span>
+            </button>
+            <button class="filter-btn" data-filter="web" aria-pressed="false">
+              Web development <span>11</span>
+            </button>
+            <button class="filter-btn" data-filter="app" aria-pressed="false">
+              App development <span>02</span>
+            </button>
+            <button class="filter-btn" data-filter="ai" aria-pressed="false">
+              AI / ML <span>07</span>
+            </button>
+          </div>
+          <div class="project-grid" id="projectGrid">
+            <article class="project-card featured" data-category="web">
+              <div class="project-visual art-carewell">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="art-window care-window">
+                  <div class="art-top">
+                    <i></i><i></i><i></i><b>carewell / appointments</b>
+                  </div>
+                  <div class="care-layout">
+                    <div class="care-side">
+                      <strong>cw.</strong><i></i><i></i><i></i><i></i>
+                    </div>
+                    <div class="care-main">
+                      <small>CLINIC OVERVIEW</small><b>Good morning, team</b>
+                      <div class="care-stats">
+                        <span
+                          ><strong>24</strong><small>Appointments</small></span
+                        ><span
+                          ><strong>06</strong><small>High risk</small></span
+                        >
+                      </div>
+                      <div class="care-row">
+                        <i></i><span>Dr. Sarah · 10:30 AM</span><b>Confirmed</b>
+                      </div>
+                      <div class="care-row">
+                        <i></i><span>Dr. Rahman · 11:00 AM</span><b>Review</b>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+                <span class="visual-index">01</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>WEB DEVELOPMENT</span><span>01 / 20</span>
+                </div>
+                <h3>Carewell — Clinic Appointment Portal</h3>
+                <p>
+                  Full-stack web application with patient booking, staff
+                  scheduling, appointment management, and an AI no-show risk
+                  prediction service. Predictions support staff decisions;
+                  booking remains available if the ML service is unavailable.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span
+                  ><span>Node.js</span><span>Express</span><span>MongoDB</span
+                  ><span>JWT</span>
+                </div>
+                <a class="project-link" href="#contact"
+                  >Ask me about this project <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="web">
+              <div class="project-visual art-food">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="food-preview">
+                  <div class="food-brand">FRESH<span>•</span>MARKET</div>
+                  <div class="food-title">Eat fresh.<br />Live well.</div>
+                  <div class="food-produce">
+                    <b>🥑</b><b>🥕</b><b>🍋</b><b>🥦</b>
+                  </div>
+                  <small>FRESH PICKS · EVERY DAY</small>
+                </div>
+                <span class="visual-index">02</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>WEB DEVELOPMENT</span><span>02 / 20</span>
+                </div>
+                <h3>Foods &amp; Vegetables Website</h3>
+                <p>
+                  Food and vegetables website from your existing front-end
+                  project files.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="Foods%20and%20Vegetables%20Website/index.html"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Open local demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="web">
+              <div class="project-visual art-paradise">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="paradise-scene">
+                  <div class="paradise-sun"></div>
+                  <div class="paradise-copy">
+                    <small>ESCAPE THE ORDINARY</small>PARADISE
+                  </div>
+                  <div class="paradise-hill h1"></div>
+                  <div class="paradise-hill h2"></div>
+                  <span class="paradise-cta">DISCOVER MORE&nbsp; ↗</span>
+                </div>
+                <span class="visual-index">03</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>WEB DEVELOPMENT</span><span>03 / 20</span>
+                </div>
+                <h3>Paradise Landing Page</h3>
+                <p>
+                  Responsive tropical resort landing page previously included in
+                  the portfolio.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span
+                  ><span>Live demo</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://nijhumtara.github.io/Paradise_Landing_Web_Page/"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Live demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="web">
+              <div class="project-visual art-voyager">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="voyager-card">
+                  <div class="voyager-brand">✦ VOYAGER <b>PLUS</b></div>
+                  <div class="voyager-copy">
+                    <small>TRAVEL WITH CONFIDENCE</small
+                    ><strong>Your journey.<br />Covered.</strong
+                    ><span>Travel insurance made simple.</span
+                    ><i>Get a quote&nbsp; →</i>
+                  </div>
+                  <div class="voyager-sun"></div>
+                  <div class="voyager-mountain one"></div>
+                  <div class="voyager-mountain two"></div>
+                </div>
+                <span class="visual-index">04</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>WEB DEVELOPMENT</span><span>04 / 20</span>
+                </div>
+                <h3>Voyager Plus — Travel Insurance</h3>
+                <p>
+                  Responsive multi-step travel insurance assessment website with
+                  a progress stepper, dynamic form fields, and tax calculation.
+                </p>
+                <div class="project-stack">
+                  <span>HTML5</span><span>CSS3</span
+                  ><span>Vanilla JavaScript</span><span>Multi-step form</span
+                  ><span>Live demo</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://nijhumtara.github.io/Travel_Insurance_Website/"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Live demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="web">
+              <div class="project-visual art-invoice">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="invoice-sheet">
+                  <div class="invoice-head">INVOICE <b>#0048</b></div>
+                  <div class="invoice-rule"></div>
+                  <div class="invoice-row"></div>
+                  <div class="invoice-row short"></div>
+                  <div class="invoice-row"></div>
+                  <div class="invoice-total">
+                    <span>TOTAL DUE</span><b>$2,450.00</b>
+                  </div>
+                </div>
+                <span class="visual-index">05</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>WEB DEVELOPMENT</span><span>05 / 20</span>
+                </div>
+                <h3>InvoiceFlow</h3>
+                <p>
+                  Invoice generator concept previously included in the
+                  portfolio. Keep this entry if this is your own completed
+                  project and the linked demo is still active.
+                </p>
+                <div class="project-stack">
+                  <span>React</span><span>JavaScript</span
+                  ><span>PDF generation</span><span>Verify project</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://invoice-generator-using-react.vercel.app"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Live demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="web">
+              <div class="project-visual art-weather">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="weather-widget">
+                  <div class="weather-city">DHAKA <span>☰</span></div>
+                  <div class="weather-sun">☀</div>
+                  <div class="weather-temp">29°</div>
+                  <div class="weather-desc">Mostly sunny</div>
+                  <div class="weather-days">
+                    <i>MON ☀</i><i>TUE ☁</i><i>WED ☀</i><i>THU ☂</i>
+                  </div>
+                </div>
+                <span class="visual-index">06</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>WEB DEVELOPMENT</span><span>06 / 20</span>
+                </div>
+                <h3>Weather Dashboard</h3>
+                <p>
+                  Weather dashboard concept previously included in the
+                  portfolio. Confirm the live demo and API implementation before
+                  publishing.
+                </p>
+                <div class="project-stack">
+                  <span>React</span><span>API</span><span>Charts</span
+                  ><span>Verify project</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://weather-application-using-react-indol.vercel.app/"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Live demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="web">
+              <div class="project-visual art-currency">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="currency-panel">
+                  <small>LIVE CURRENCY CONVERTER</small>
+                  <div class="currency-field">
+                    <span>🇺🇸 &nbsp; USD</span><b>100.00</b>
+                  </div>
+                  <div class="currency-swap">⇅</div>
+                  <div class="currency-field result">
+                    <span>🇪🇺 &nbsp; EUR</span><b>92.40</b>
+                  </div>
+                  <div class="currency-foot">Indicative conversion preview</div>
+                </div>
+                <span class="visual-index">07</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>WEB DEVELOPMENT</span><span>07 / 20</span>
+                </div>
+                <h3>Currency Converter</h3>
+                <p>
+                  A front-end currency conversion project with user input and
+                  conversion interactions.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span
+                  ><span>Front-end</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="CurrencyConvertor%20PJ/index.html"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Open local demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="web">
+              <div class="project-visual art-tictactoe">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="tic-board">
+                  <i>×</i><i></i><i>○</i><i>○</i><i>×</i><i></i><i></i><i></i
+                  ><i>×</i>
+                </div>
+                <div class="art-side-note">PLAYER X <b>YOUR TURN</b></div>
+                <span class="visual-index">08</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>WEB DEVELOPMENT</span><span>08 / 20</span>
+                </div>
+                <h3>Tic-Tac-Toe</h3>
+                <p>
+                  A browser-based Tic-Tac-Toe game built with vanilla
+                  JavaScript.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span
+                  ><span>Game</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="Tic-Tac-Toe%20PJ/index.html"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Open local demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="web">
+              <div class="project-visual art-amazon">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="amazon-preview">
+                  <div class="amazon-nav">
+                    <b>amazon<span>.in</span></b
+                    ><i>Search products...</i><small>Account&nbsp; ▾</small>
+                  </div>
+                  <div class="amazon-hero">
+                    <small>DEALS OF THE DAY</small
+                    ><strong>Upgrade your<br />everyday.</strong
+                    ><span>Shop now →</span>
+                  </div>
+                  <div class="amazon-products">
+                    <i>▰</i><i>▱</i><i>▰</i><i>▱</i>
+                  </div>
+                </div>
+                <span class="visual-index">09</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>WEB DEVELOPMENT</span><span>09 / 20</span>
+                </div>
+                <h3>Amazon Homepage UI</h3>
+                <p>
+                  Front-end recreation of an e-commerce homepage from your
+                  existing portfolio files.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span><span>CSS</span
+                  ><span>Front-end practice</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="Amazon/index.html"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Open local demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="web">
+              <div class="project-visual art-rps">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="rps-panel">
+                  <small>ROCK · PAPER · SCISSORS</small>
+                  <div class="rps-choices"><b>✊</b><b>✋</b><b>✌</b></div>
+                  <div class="rps-score">
+                    <span>YOU <strong>03</strong></span
+                    ><i>VS</i><span>CPU <strong>02</strong></span>
+                  </div>
+                  <div class="rps-result">YOU WIN THIS ROUND!</div>
+                </div>
+                <span class="visual-index">10</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>WEB DEVELOPMENT</span><span>10 / 20</span>
+                </div>
+                <h3>Rock Paper Scissors</h3>
+                <p>
+                  A browser game where the player competes against the computer.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span
+                  ><span>Game</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="Rock-Paper-Scissor/index.html"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Open local demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="web">
+              <div class="project-visual art-clock">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="clock-face">
+                  <span class="clock-number n12">12</span
+                  ><span class="clock-number n3">3</span
+                  ><span class="clock-number n6">6</span
+                  ><span class="clock-number n9">9</span><i></i><b></b><em></em
+                  ><strong></strong>
+                </div>
+                <span class="visual-index">11</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>WEB DEVELOPMENT</span><span>11 / 20</span>
+                </div>
+                <h3>Analog Clock</h3>
+                <p>
+                  A browser-based analog clock built with HTML, CSS, and
+                  JavaScript.
+                </p>
+                <div class="project-stack">
+                  <span>HTML</span><span>CSS</span><span>JavaScript</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="AnalogClock/index.html"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Open local demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="app">
+              <div class="project-visual art-uniibridge">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="phone-mock">
+                  <div class="phone-top">
+                    <i></i><b>unii<span>bridge</span></b
+                    ><i>•••</i>
+                  </div>
+                  <div class="phone-title">
+                    Find your <b>future.</b
+                    ><small>Explore universities around the world</small>
+                  </div>
+                  <div class="phone-map"><span>✈</span></div>
+                  <div class="uni-countries">
+                    <b>🇬🇧 UK</b><b>🇺🇸 USA</b><b>🇨🇦 Canada</b><b>🇦🇺 Australia</b>
+                  </div>
+                  <div class="phone-lines"><b></b><b></b></div>
+                  <div class="phone-nav"><i></i><i></i><i></i><i></i></div>
+                </div>
+                <span class="visual-index">12</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>MOBILE APPLICATION</span><span>12 / 20</span>
+                </div>
+                <h3>UniiBridge — Study Abroad Platform</h3>
+                <p>
+                  Flutter and Supabase study-abroad information platform with
+                  structured university data for 20 universities across the UK,
+                  USA, Canada, and Australia. Includes database recovery work
+                  and a GitHub Actions keep-alive workflow.
+                </p>
+                <div class="project-stack">
+                  <span>Flutter</span><span>Dart</span><span>Supabase</span
+                  ><span>PostgreSQL</span><span>PostgreSQL</span
+                  ><span>GitHub Actions</span><span>Screenshots</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/Nijhumtara/Unibridge_Mobile_Application_Using_Flutter"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Source & screenshots <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="app">
+              <div class="project-visual art-fixalert">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="phone-mock fix-phone">
+                  <div class="phone-top"><i></i><b>FixAlert</b><i>•••</i></div>
+                  <div class="fix-greeting">
+                    Hello, citizen 👋<small>Make your community better</small>
+                  </div>
+                  <div class="fix-map"><span>⌖</span><i></i></div>
+                  <div class="fix-report">
+                    <b>Report an issue</b
+                    ><small>Help us keep your area safe</small>
+                    <div><i>♻</i><i>⚡</i><i>💧</i></div>
+                  </div>
+                  <div class="phone-nav"><i></i><i></i><i></i><i></i></div>
+                </div>
+                <span class="visual-index">13</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>MOBILE APPLICATION</span><span>13 / 20</span>
+                </div>
+                <h3>FixAlert — Community Issue Reporting</h3>
+                <p>
+                  Role-based community issue reporting app for Citizens,
+                  Volunteers, and Admins, with GPS verification, report
+                  lifecycle management, anti-spam controls, and technical
+                  documentation.
+                </p>
+                <div class="project-stack">
+                  <span>Flutter</span><span>Dart</span><span>Supabase</span
+                  ><span>PostgreSQL</span><span>PostgreSQL</span><span>GPS</span
+                  ><span>Deep links</span><span>Screenshots</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/EcoAlert/EcoAlert---Community-Environmental-Reporting-Application"
+                  target="_blank"
+                  rel="noreferrer"
+                  >Source & screenshots <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="ai">
+              <div class="project-visual art-fracture">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="xray-card">
+                  <div class="xray-image">
+                    <div class="bone-shape"></div>
+                    <span class="xray-scan">SCAN AREA</span>
+                  </div>
+                  <div class="ai-readout">
+                    <small>MODEL OUTPUT</small><b>Fracture <em>DETECTED</em></b>
+                    <div><i style="width: 86%"></i></div>
+                    <small>Confidence visualization · 0.86</small>
+                  </div>
+                </div>
+                <span class="visual-index">14</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>AI / MACHINE LEARNING</span><span>14 / 20</span>
+                </div>
+                <h3>Bone Fracture Detection from X-rays</h3>
+                <p>
+                  Educational binary image-classification project distinguishing
+                  fractured and not-fractured X-rays using EfficientNetB0
+                  transfer learning, augmentation, fine-tuning, and evaluation.
+                  Not a clinically validated diagnostic system.
+                </p>
+                <div class="project-stack">
+                  <span>Python</span><span>TensorFlow</span><span>Keras</span
+                  ><span>EfficientNetB0</span><span>CNN</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/Nijhumtara/Bone_Fracture_Detection_from_X-Ray_Images_Using_CNN.git"
+                  >GitHub Demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="ai">
+              <div class="project-visual art-video">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="video-frame">
+                  <div class="video-person p1"><i></i><b></b></div>
+                  <div class="video-person p2"><i></i><b></b></div>
+                  <span class="detect-box box1">PERSON · 0.96</span
+                  ><span class="detect-box box2">PERSON · 0.91</span>
+                  <div class="video-controls">
+                    ▶ &nbsp; 00:08 / 00:24 <span>● REC</span>
+                  </div>
+                </div>
+                <span class="visual-index">15</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>AI / MACHINE LEARNING</span><span>15 / 20</span>
+                </div>
+                <h3>Video Object Detection — MobileNet SSD</h3>
+                <p>
+                  Processes video frame by frame with a pretrained MobileNet SSD
+                  model, drawing bounding boxes, class labels, and confidence
+                  scores, then saves the annotated video.
+                </p>
+                <div class="project-stack">
+                  <span>Python</span><span>OpenCV</span
+                  ><span>MobileNet SSD</span><span>Caffe</span
+                  ><span>Google Colab</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/Nijhumtara/Object_Detection_From_Video_Using_MobileNet_SSD.git"
+                  >GitHub Demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="ai">
+              <div class="project-visual art-logistic">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="chart-panel">
+                  <small>CLASSIFICATION · PURCHASE PROBABILITY</small>
+                  <div class="scatter-plot">
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                    ><i></i><i></i><i></i><i></i><b></b>
+                  </div>
+                  <div class="chart-legend">
+                    <span>● Purchased</span><span>● Not purchased</span>
+                  </div>
+                  <strong>Decision boundary</strong>
+                </div>
+                <span class="visual-index">16</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>AI / MACHINE LEARNING</span><span>16 / 20</span>
+                </div>
+                <h3>Sales Prediction — Logistic Regression</h3>
+                <p>
+                  Binary classification project predicting customer purchase
+                  behavior from age and estimated salary using the Social
+                  Network Ads dataset.
+                </p>
+                <div class="project-stack">
+                  <span>Python</span><span>scikit-learn</span
+                  ><span>Logistic Regression</span><span>Feature scaling</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/Nijhumtara/Sales_Prediction_Using_Logistic_Regression.git"
+                  >GitHub Demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="ai">
+              <div class="project-visual art-mlp">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="neural-panel">
+                  <small>NEURAL NETWORK · MLP</small>
+                  <div class="neural-net">
+                    <div><i></i><i></i><i></i><i></i></div>
+                    <div><i></i><i></i><i></i><i></i><i></i></div>
+                    <div><i></i><i></i><i></i></div>
+                  </div>
+                  <div class="neural-labels">
+                    <span>INPUT</span><span>HIDDEN LAYERS</span
+                    ><span>OUTPUT</span>
+                  </div>
+                  <b>Forward propagation</b>
+                </div>
+                <span class="visual-index">17</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>AI / MACHINE LEARNING</span><span>17 / 20</span>
+                </div>
+                <h3>Sales Prediction — Multi-Layer Perceptron</h3>
+                <p>
+                  Neural-network classification project predicting customer
+                  purchase behavior, with preprocessing, feature scaling,
+                  loss-curve and decision-boundary visualization.
+                </p>
+                <div class="project-stack">
+                  <span>Python</span><span>scikit-learn</span><span>MLP</span
+                  ><span>Neural network</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/Nijhumtara/Sales_Prediction_Using_Multi_Layer_Perceptron.git"
+                  >GitHub Demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="ai">
+              <div class="project-visual art-yolo">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="ppe-scene">
+                  <div class="worker-shape"><i></i><b></b><em></em></div>
+                  <span class="ppe-box helmet">HELMET 0.98</span
+                  ><span class="ppe-box vest">VEST 0.94</span
+                  ><span class="ppe-box person">PERSON 0.99</span>
+                  <div class="ppe-status">● PPE DETECTED</div>
+                </div>
+                <span class="visual-index">18</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>AI / MACHINE LEARNING</span><span>18 / 20</span>
+                </div>
+                <h3>Workers Safety Equipment Detection — YOLO</h3>
+                <p>
+                  Object detection project trained on a custom Roboflow dataset
+                  to identify PPE such as helmets, vests, gloves, shoes, and
+                  people in workplace images.
+                </p>
+                <div class="project-stack">
+                  <span>Python</span><span>YOLO</span><span>Roboflow</span
+                  ><span>Object detection</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/Nijhumtara/Workers_Safety_Equipment_Detection_using_YOLO.git"
+                  >GitHub Demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="ai">
+              <div class="project-visual art-kmeans">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="cluster-panel">
+                  <small>K-MEANS · CUSTOMER SEGMENTS</small>
+                  <div class="cluster-plot">
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i
+                    ><i></i><i></i><i></i><i></i><i></i><b></b><em></em
+                    ><strong></strong>
+                  </div>
+                  <div class="cluster-legend">
+                    <span>● Cluster 1</span><span>● Cluster 2</span
+                    ><span>● Cluster 3</span>
+                  </div>
+                  <small>ANNUAL INCOME × SPENDING SCORE</small>
+                </div>
+                <span class="visual-index">19</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>AI / MACHINE LEARNING</span><span>19 / 20</span>
+                </div>
+                <h3>Income &amp; Spending Analysis — K-Means</h3>
+                <p>
+                  Unsupervised customer segmentation using annual income and
+                  spending score, with the Elbow Method and cluster-centroid
+                  visualization.
+                </p>
+                <div class="project-stack">
+                  <span>Python</span><span>scikit-learn</span
+                  ><span>K-Means</span><span>Clustering</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/Nijhumtara/Income_-_Spent_Analysis_Using_K_Means_Clustering.git"
+                  >GitHub Demo <span>↗</span></a
+                >
+              </div>
+            </article>
+            <article class="project-card" data-category="ai">
+              <div class="project-visual art-linear">
+                <span class="visual-label">PROJECT PREVIEW</span>
+                <div class="regression-panel">
+                  <small>LINEAR REGRESSION · SCORE ESTIMATE</small>
+                  <div class="regression-plot">
+                    <svg viewBox="0 0 300 150" aria-hidden="true">
+                      <path d="M15 130 L285 12" class="reg-line" />
+                      <g class="reg-dots">
+                        <circle cx="34" cy="119" r="4" />
+                        <circle cx="60" cy="105" r="4" />
+                        <circle cx="83" cy="100" r="4" />
+                        <circle cx="104" cy="88" r="4" />
+                        <circle cx="129" cy="82" r="4" />
+                        <circle cx="151" cy="68" r="4" />
+                        <circle cx="180" cy="66" r="4" />
+                        <circle cx="201" cy="49" r="4" />
+                        <circle cx="226" cy="43" r="4" />
+                        <circle cx="253" cy="28" r="4" />
+                      </g>
+                    </svg>
+                  </div>
+                  <div class="prediction-chip">
+                    <span>PREDICTED SCORE</span><b>87.5 <small>/ 100</small></b>
+                  </div>
+                </div>
+                <span class="visual-index">20</span>
+              </div>
+              <div class="project-info">
+                <div class="project-meta">
+                  <span>AI / MACHINE LEARNING</span><span>20 / 20</span>
+                </div>
+                <h3>Exam Score Prediction — Linear Regression</h3>
+                <p>
+                  Regression project estimating final exam scores from
+                  attendance rate, weekly study hours, and internet access,
+                  including preprocessing and evaluation.
+                </p>
+                <div class="project-stack">
+                  <span>Python</span><span>scikit-learn</span
+                  ><span>Linear Regression</span><span>Regression</span>
+                </div>
+                <a
+                  class="project-link"
+                  href="https://github.com/Nijhumtara/Exam_Score_Prediction_Using_Linear_Regression.git"
+                  >GitHub Demo <span>↗</span></a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
 
-            <!-- Paradise Landing Page -->
-            <a
-              href="https://nijhumtara.github.io/Paradise_Landing_Web_Page/"
-              target="_blank"
-              class="project"
-            >
-              <h3>Paradise Landing Page</h3>
-              <p>
-                A tropical-themed, fully responsive single-page website built
-                with HTML5 and CSS3 for a resort/hotel client with smooth
-                scrolling and a modern layout.
-              </p>
+      <section id="certifications" class="portfolio-extra">
+        <div class="section-heading">
+          <span class="section-subtitle">MY LEARNING</span>
+          <h2>Certifications</h2>
+          <p>Professional training and technical learning achievements.</p>
+        </div>
+
+        <div class="certificate-grid">
+          <div class="certificate-card">
+            <div class="certificate-icon">🤖</div>
+            <h3>Artificial Intelligence</h3>
+            <p>30 Days Internship</p>
+            <span>Gobeshona Learning Academy</span>
+            <span>October 2026</span>
+
+            <a href="assets/certificates/ai-internship.pdf" target="_blank">
+              View Certificate ↗
+            </a>
+          </div>
+
+          <div class="certificate-card">
+            <div class="certificate-icon">🧠</div>
+            <h3>Machine Learning</h3>
+            <p>30 Days Internship</p>
+            <span>Gobeshona Learning Academy</span>
+            <span>October 2026</span>
+
+            <a href="assets/certificates/ml-internship.pdf" target="_blank">
+              View Certificate ↗
             </a>
           </div>
         </div>
       </section>
-      <section id="contact">
-        <div class="contact">
-          <h2>Contact</h2>
-          <p>Email: nijhumtara1311@gmail.com</p>
-          <div id="feedback">
-            <h2>Contact Me :</h2>
-            <form
-              action="https://formspree.io/f/maqkygza"
-              method="POST"
-              id="form"
+
+      <!-- ACHIEVEMENTS SECTION -->
+      <section id="achievements" class="portfolio-extra">
+        <div class="section-heading">
+          <span class="section-subtitle">BEYOND ACADEMICS</span>
+          <h2>Achievements & Activities</h2>
+          <p>Competitions, recognitions, and extracurricular activities.</p>
+        </div>
+
+        <div class="achievement-grid">
+          <div class="achievement-card">
+            <div class="achievement-icon">🥈</div>
+            <h3>Runner-Up</h3>
+            <p>Circuit Solving Competition</p>
+            <span>LUEC | 2024</span>
+
+            <a
+              href="assets/certificates/runner-up.pdf"
+              target="_blank"
+              rel="noopener noreferrer"
             >
-              <div>
-                <p>Name</p>
-                <input
-                  class="input-field"
-                  id="name"
-                  type="text"
-                  name="name"
-                  placeholder="John Doe"
-                  autocomplete="off"
-                  required
-                />
-              </div>
-              <div>
-                <p>Email</p>
-                <input
-                  class="input-field"
-                  id="email"
-                  type="email"
-                  name="email"
-                  placeholder="john123@gmail.com"
-                  autocomplete="off"
-                  required
-                />
-              </div>
-              <div>
-                <p>Subject</p>
-                <input
-                  class="input-field"
-                  id="subject"
-                  type="text"
-                  name="subject"
-                  placeholder="Project Inquiry"
-                  autocomplete="off"
-                  required
-                />
-              </div>
-              <div>
-                <p>Message</p>
-                <textarea
-                  class="input-field"
-                  id="message"
-                  rows="4"
-                  minlength="5"
-                  required
-                  name="textarea"
-                  placeholder="Tell me about your project..."
-                  autocomplete="off"
-                ></textarea>
-              </div>
-              <button id="button" type="submit" onclick="sendMail()">
-                Send Message
-              </button>
-            </form>
+              View Certificate ↗
+            </a>
+          </div>
+
+          <div class="achievement-card">
+            <div class="achievement-icon">🏆</div>
+            <h3>BEST FEMALE BEGINNER PRIZE</h3>
+            <p>Beginner Hunt</p>
+            <span>LU CSE ACM COMMUNITY | 2024</span>
+
+            <a
+              href="assets/certificates/prize.png"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View Prize ↗
+            </a>
           </div>
         </div>
       </section>
-      <footer>
-        <p>© 2025 Nazma Begum. All Rights Reserved.</p>
-      </footer>
-    </div>
-    <!-- Modals for each project -->
-    <div class="modal" id="modal1">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('modal1')">&times;</span>
-        <iframe src="Amazon/index.html"></iframe>
-      </div>
-    </div>
-    <div class="modal" id="modal2">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('modal2')">&times;</span>
-        <iframe src="Rock-Paper-Scissor/index.html"></iframe>
-      </div>
-    </div>
-    <div class="modal" id="modal3">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('modal3')">&times;</span>
-        <iframe src="AnalogClock/index.html"></iframe>
-      </div>
-    </div>
-    <div class="modal" id="modal4">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('modal4')">&times;</span>
-        <iframe src="CurrencyConvertor PJ/index.html"></iframe>
-      </div>
-    </div>
-    <div class="modal" id="modal5">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('modal5')">&times;</span>
-        <iframe src="Tic-Tac-Toe PJ/index.html"></iframe>
-      </div>
-    </div>
-    <div class="modal" id="modal6">
-      <div class="modal-content">
-        <span class="close" onclick="closeModal('modal6')">&times;</span>
-        <iframe src="Foods and Vegetables Website/index.html"></iframe>
-      </div>
-    </div>
 
+      <section class="section-pad contact-section" id="contact">
+        <div class="container contact-wrap">
+          <div>
+            <p class="section-label">05 — CONTACT</p>
+            <h2>Have an idea?<br /><span>Let's build it.</span></h2>
+            <p class="contact-copy">
+              I'm always interested in learning, collaborating, and exploring
+              meaningful projects.
+            </p>
+            <a class="contact-email" href="mailto:nijhumtara1311@gmail.com"
+              >nijhumtara1311@gmail.com ↗</a
+            >
+          </div>
+          <div class="contact-panel">
+            <h3>Let's connect</h3>
+            <p>
+              Reach out through email or find me on my professional profiles.
+            </p>
+            <a href="mailto:nijhumtara1311@gmail.com" class="contact-row"
+              ><span>Email</span><b>Send a message ↗</b></a
+            ><a
+              href="https://github.com/Nijhumtara"
+              target="_blank"
+              rel="noreferrer"
+              class="contact-row"
+              ><span>GitHub</span><b>View repositories ↗</b></a
+            ><a
+              href="https://www.linkedin.com/in/nazma-begum-21a988279"
+              target="_blank"
+              rel="noreferrer"
+              class="contact-row"
+              ><span>LinkedIn</span><b>Connect ↗</b></a
+            >
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="footer">
+      <div class="container">
+        <a class="brand" href="#home"
+          ><span class="brand-mark">N</span> nazma<span class="brand-dot"
+            >.</span
+          ></a
+        >
+        <p>
+          Designed & built with care · © <span id="year"></span> Nazma Begum
+        </p>
+        <a href="#home">Back to top ↑</a>
+      </div>
+    </footer>
     <script src="port.js"></script>
   </body>
 </html>
